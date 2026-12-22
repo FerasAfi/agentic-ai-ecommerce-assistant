@@ -15,14 +15,11 @@ A practical storefront demo for contractors, builders, and DIYers. Explore const
 
 > **Demo project:** checkout, inventory, and order tracking use local sample data. No payments are processed, and there are no live inventory, shipping, or fulfillment integrations.
 
-## 🖼️ App screenshot
+## App screenshot
 
-<!-- Add the screenshot file at docs/images/storefront.png. -->
-<p align="center">
-  <img src="docs/images/storefront.png" alt="ProBuild Supply storefront screenshot" width="100%">
-</p>
+![ProBuild Supply storefront screenshot](images/ui.png)
 
-## ✨ What you can do
+## What you can do
 
 | Capability | What it does |
 | --- | --- |
@@ -34,26 +31,9 @@ A practical storefront demo for contractors, builders, and DIYers. Explore const
 | 📸 **Search with a photo** | Upload a product image for catalog matching; local image analysis provides a fallback when Ollama Vision is unavailable. |
 | 💬 **Keep chat history** | Save consultation sessions in SQLite and revisit recent conversations. |
 
-## 🏗️ Architecture diagram
+## Architecture diagram
 
-```mermaid
-flowchart LR
-    Browser[Streamlit storefront] --> Assistant[E-commerce assistant]
-    Assistant --> Tools[Catalog and shopping tools]
-    Tools --> SQLite[(SQLite)]
-    Tools --> Chroma[(ChromaDB)]
-    Browser --> Vision[Photo recognition]
-    Vision --> SQLite
-    Assistant -. optional .-> Ollama[Ollama text and vision models]
-    Vision -. optional .-> Ollama
-
-    classDef ui fill:#1d4ed8,color:#fff,stroke:#93c5fd
-    classDef ai fill:#6d28d9,color:#fff,stroke:#c4b5fd
-    classDef data fill:#047857,color:#fff,stroke:#6ee7b7
-    class Browser ui
-    class Assistant,Tools,Vision ai
-    class SQLite,Chroma data
-```
+![ProBuild Supply e-commerce assistant architecture diagram](images/architecture.png)
 
 | Layer | Responsibility |
 | --- | --- |
@@ -63,7 +43,7 @@ flowchart LR
 | **ChromaDB** | Persistent semantic search over product details, reviews, and Q&A |
 | **Ollama (optional)** | Local text generation and image summaries; direct tools and local fallbacks remain available without it |
 
-## 🚀 Start with Docker
+## Start with Docker
 
 Install Docker Engine and the Docker Compose plugin, then run:
 
@@ -93,7 +73,7 @@ Compose stores application data in the `app-data` volume and downloaded Ollama m
 
 > **Careful:** `docker compose down -v` removes the volumes, including saved chats, cart/order data, the vector index, and downloaded models.
 
-## 💻 Run locally
+## Run locally
 
 Python 3.11 or newer is recommended. From the project directory:
 
@@ -117,7 +97,7 @@ Ollama is optional. To enable generated chat and vision responses, install Ollam
 
 On Windows, `.\run.ps1` launches Streamlit using the project `.venv`.
 
-## 🧪 Run the checks
+## Run the checks
 
 ```powershell
 python tests/test_store.py
@@ -127,7 +107,7 @@ The script checks database setup and queries, cart operations, vector retrieval,
 
 > **Test data warning:** tests force-reload the local product database and modify cart/order data. Do not run them against data you need to keep.
 
-## 🗂️ Project layout
+## Project layout
 
 ```text
 agent/
