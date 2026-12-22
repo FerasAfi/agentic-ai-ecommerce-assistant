@@ -1,0 +1,1570 @@
+[
+  {
+    "id": "PROD-101",
+    "name": "DeWalt 20V MAX XR Brushless Cordless Drill/Driver Kit",
+    "brand": "DeWalt",
+    "category": "Power Tools & Equipment",
+    "price": 199.99,
+    "rating": 4.8,
+    "review_count": 342,
+    "stock": 45,
+    "sku": "DW-DCD800D2",
+    "description": "High-performance brushless drill/driver engineered for heavy commercial framing and cabinet installation. Features a 2-speed metal transmission, variable speed trigger, and 3-mode pivoting LED light.",
+    "key_specs": {
+      "Voltage": "20V MAX",
+      "Motor Type": "Brushless",
+      "Max Torque": "850 in-lbs",
+      "Chuck Size": "1/2 inch Metal Ratcheting",
+      "Speed (RPM)": "0-650 / 0-2,000 RPM",
+      "Weight": "3.2 lbs (tool only)",
+      "Battery System": "DeWalt 20V MAX Lithium-Ion",
+      "Warranty": "3-Year Limited"
+    },
+    "features": [
+      "Up to 40% more unit watts out compared to DCD791B",
+      "Heavy-duty 1/2-inch metal ratcheting chuck for superior bit retention",
+      "3-position pivoting LED work light with 20-minute spotlight mode",
+      "Includes (2) 2.0Ah batteries, charger, and contractor kit bag"
+    ],
+    "pros": [
+      "Extremely high torque for compact size",
+      "All-metal chuck doesn't slip on hole saws",
+      "Pivoting LED illuminates dark stud bays effectively"
+    ],
+    "cons": [
+      "2.0Ah batteries drain quickly under continuous auger bit use (recommend 5.0Ah for framing)",
+      "Slightly heavier than sub-compact 12V drills"
+    ],
+    "reviews": [
+      {
+        "author": "Dave M., General Contractor",
+        "rating": 5,
+        "verified": true,
+        "date": "2026-09-14",
+        "title": "Framing beast, never stalls",
+        "comment": "Used this for a 3-story residential framing job drilling 1-inch holes for Romex wire. It chewed through triple 2x4 studs effortlessly. Doesn't overheat like my old brushed model."
+      },
+      {
+        "author": "Carlos R., Electrician",
+        "rating": 5,
+        "verified": true,
+        "date": "2026-10-02",
+        "title": "The LED light is a game changer in crawlspaces",
+        "comment": "The pivoting work light is bright enough that I didn't even need my headlamp in the attic. Metal chuck locks down spade bits tight without slipping."
+      },
+      {
+        "author": "Tim K., DIY Remodeler",
+        "rating": 4,
+        "verified": true,
+        "date": "2026-10-21",
+        "title": "Great tool, upgrade to 5Ah batteries if doing big decks",
+        "comment": "Outstanding drill, but if you are sinking 6-inch structural lag screws all day for a deck, get the 5.0Ah or PowerStack battery. The included 2.0Ah packs recharge fast though."
+      }
+    ],
+    "qa": [
+      {
+        "q": "Does this kit include a hammer drill function for masonry?",
+        "a": "No, this is the DCD800 drill/driver. If you need hammer drill functionality for brick or concrete, check the DCD805 hammer drill model."
+      },
+      {
+        "q": "Are the included batteries compatible with older DeWalt 20V tools?",
+        "a": "Yes, all DeWalt 20V MAX batteries are backward and forward compatible with the entire 20V MAX tool lineup."
+      }
+    ],
+    "image_url": "https://images.unsplash.com/photo-1504148455328-c376907d081c?auto=format&fit=crop&w=600&q=80"
+  },
+  {
+    "id": "PROD-102",
+    "name": "Milwaukee M18 FUEL 1-1/8\" SDS-Plus Rotary Hammer",
+    "brand": "Milwaukee",
+    "category": "Power Tools & Equipment",
+    "price": 379.0,
+    "rating": 4.9,
+    "review_count": 188,
+    "stock": 18,
+    "sku": "MW-2915-20",
+    "description": "Industrial concrete drilling solution with AUTOSTOP kickback control. Delivers 3.6 ft-lbs of impact energy, making it ideal for anchors, mechanical anchors, and light chipping in poured concrete and masonry.",
+    "key_specs": {
+      "Voltage": "18V",
+      "Chuck Type": "SDS-Plus",
+      "Blow Energy": "3.6 ft-lbs",
+      "Max Concrete Capacity": "1-1/8 inch",
+      "BPM": "0-4,600 BPM",
+      "Weight": "7.5 lbs",
+      "Modes": "Rotary Hammer, Hammer Only (Chipping), Rotation Only",
+      "Safety Features": "AUTOSTOP Kickback Control"
+    },
+    "features": [
+      "POWERSTATE Brushless Motor provides corded-equivalent power",
+      "AUTOSTOP kickback control prevents over-rotation when binding in rebar",
+      "AVS Anti-Vibration System reduces contractor fatigue during overhead drilling",
+      "Compatible with Milwaukee M18 REDLITHIUM battery packs"
+    ],
+    "pros": [
+      "Punches through 4000 PSI concrete like butter",
+      "Kickback protection saves wrists on rebar strikes",
+      "Low vibration level even during extended chipping"
+    ],
+    "cons": [
+      "Tool-only (requires M18 High Output battery for peak performance)",
+      "Heavier for one-handed overhead anchor setting"
+    ],
+    "reviews": [
+      {
+        "author": "Mark S., Commercial Mason",
+        "rating": 5,
+        "verified": true,
+        "date": "2026-08-11",
+        "title": "Replaced my corded Hilti on the jobsite",
+        "comment": "Drilled over 200 1/2-inch wedge anchor holes in precast concrete tilt-up slabs on one 8.0Ah battery charge. The AUTOSTOP tripped once when I grazed rebar and probably saved my wrist."
+      },
+      {
+        "author": "Brendan G., Plumbing Contractor",
+        "rating": 5,
+        "verified": true,
+        "date": "2026-09-28",
+        "title": "Chipping mode is surprisingly capable",
+        "comment": "Used with a 1-inch flat chisel to knock out concrete trenches for drain relocation. Fast, light, and zero cords across wet basement floors."
+      }
+    ],
+    "qa": [
+      {
+        "q": "Will this drill through solid granite or cured foundation walls?",
+        "a": "Yes, with 3.6 ft-lbs of impact energy and high-grade carbide SDS-plus bits, it easily cores through cured high-PSI foundation walls and rock."
+      },
+      {
+        "q": "Can you turn off hammering to drill in wood or steel?",
+        "a": "Yes, it has a 3-mode selector: rotation only, hammer with rotation, and hammer only for chisel work."
+      }
+    ],
+    "image_url": "https://images.unsplash.com/photo-1572981779307-38b8cabb2407?auto=format&fit=crop&w=600&q=80"
+  },
+  {
+    "id": "PROD-103",
+    "name": "Makita 5007MGA 7-1/4\" Magnesium Circular Saw with Electric Brake",
+    "brand": "Makita",
+    "category": "Power Tools & Equipment",
+    "price": 149.0,
+    "rating": 4.7,
+    "review_count": 512,
+    "stock": 32,
+    "sku": "MAK-5007MGA",
+    "description": "Pro framer circular saw built with lightweight magnesium components for durability and balance. Features a 15 AMP motor, electric brake, dual LED lights, and 56-degree bevel capacity.",
+    "key_specs": {
+      "Power Source": "120V Corded AC",
+      "Amperage": "15.0 AMP",
+      "Blade Diameter": "7-1/4 inch",
+      "Max Cut Depth at 90°": "2-1/2 inch",
+      "Max Cut Depth at 45°": "1-3/4 inch",
+      "Bevel Stops": "22.5°, 45°, 56°",
+      "Weight": "10.6 lbs",
+      "Safety": "Electric Brake"
+    },
+    "features": [
+      "Magnesium die-cast shoe and gear housing for light weight and jobsite ruggedness",
+      "Electric blade brake stops blade in under 2 seconds upon releasing trigger",
+      "Clear line-of-sight with built-in dust blower and twin LED lights",
+      "Large cutting capacity cuts 2x dimensional lumber in a single pass at 45 degrees"
+    ],
+    "pros": [
+      "Electric brake adds immense safety and speeds up cuts",
+      "Magnesium plate stays flat even after jobsite drops",
+      "Huge bevel capacity up to 56 degrees for steep pitch rafters"
+    ],
+    "cons": [
+      "Corded (requires heavy-duty 12-gauge extension cord for full 15A draw)",
+      "Included framing blade is decent, but fine finish cuts require a 40T/60T blade"
+    ],
+    "reviews": [
+      {
+        "author": "Jason P., Lead Carpenter",
+        "rating": 5,
+        "verified": true,
+        "date": "2026-07-22",
+        "title": "The gold standard framing saw",
+        "comment": "I've framed custom homes for 18 years. Cordless saws are fine for punch lists, but when gang-cutting LVL beams or rafters all morning, you want this Makita. The brake is instant and the magnesium shoe doesn't bend."
+      },
+      {
+        "author": "Steve L., Deck Builder",
+        "rating": 4,
+        "verified": true,
+        "date": "2026-08-30",
+        "title": "Power to spare, cord is heavy-duty",
+        "comment": "Rips wet pressure-treated 2x10s without bogging down. The depth adjustment lever is quick to release and re-clamp."
+      }
+    ],
+    "qa": [
+      {
+        "q": "Does this saw cut through engineered lumber like LVL and Parallam?",
+        "a": "Yes, the 15 AMP motor produces 5,800 RPM with plenty of torque for dense engineered LVL lumber."
+      }
+    ],
+    "image_url": "https://images.unsplash.com/photo-1586864387967-d02ef85d93e8?auto=format&fit=crop&w=600&q=80"
+  },
+  {
+    "id": "PROD-104",
+    "name": "Bosch GLL3-330CG 360-Degree 3-Plane Green Beam Connected Laser Level",
+    "brand": "Bosch",
+    "category": "Measurement & Layout",
+    "price": 499.0,
+    "rating": 4.9,
+    "review_count": 140,
+    "stock": 14,
+    "sku": "BSH-GLL3330CG",
+    "description": "Ultimate commercial grade layout laser providing three 360-degree green laser planes for plumb, level, and 90-degree square alignment across entire rooms. Features Bluetooth connectivity and dual-power options.",
+    "key_specs": {
+      "Beam Color": "High-Visibility Green",
+      "Laser Class": "Class II, < 1mW",
+      "Accuracy": "±3/32 inch at 30 feet",
+      "Working Range": "Up to 200 ft (330 ft with LR8 receiver)",
+      "Self-Leveling Range": "±4 degrees",
+      "Power Source": "Bosch 12V Max Li-Ion or 4 AA Alkaline",
+      "IP Rating": "IP54 Dust & Splash Protected",
+      "Mounting Thread": "1/4-20 & 5/8-11"
+    },
+    "features": [
+      "VisiMax dynamic temperature monitoring prevents diode overheating",
+      "Bright green beam is up to 4X brighter than standard red laser lines",
+      "Bluetooth smartphone control to adjust line visibility and avoid bumping setup",
+      "Three 360-degree planes allow concurrent floor, wall, and ceiling layout"
+    ],
+    "pros": [
+      "Outstanding daylight visibility inside commercial warehouses",
+      "Phone app lets you sleep laser without touching the tripod",
+      "Micro-fine adjustment mount included"
+    ],
+    "cons": [
+      "Direct outdoor bright sunlight still requires optional Bosch LR8 detector",
+      "Higher price point aimed at pros"
+    ],
+    "reviews": [
+      {
+        "author": "Ken T., Commercial Drywall Sub",
+        "rating": 5,
+        "verified": true,
+        "date": "2026-09-05",
+        "title": "Essential for drop ceilings and track layout",
+        "comment": "We square up metal stud tracks in high-rise floor plates. Having 3 full 360 planes running simultaneously cuts layout time in half. Green line is razor sharp at 70 feet."
+      },
+      {
+        "author": "Rachel B., Tile Contractor",
+        "rating": 5,
+        "verified": true,
+        "date": "2026-10-15",
+        "title": "Saved days on a luxury bathroom renovation",
+        "comment": "Floor-to-ceiling large format tiles require exact gridlines. This laser paid for itself on the first custom master bath."
+      }
+    ],
+    "qa": [
+      {
+        "q": "Can it be used outdoors in direct sunlight?",
+        "a": "For direct outdoor daylight, use pulse mode paired with the Bosch LR8 or LR6 laser receiver, which detects the beam up to 330 ft."
+      },
+      {
+        "q": "Does it lock the pendulum for sloped handrail layout?",
+        "a": "Yes, manual mode locks the lines at any angle for stairs, ramps, and custom rake walls."
+      }
+    ],
+    "image_url": "https://images.unsplash.com/photo-1581092160607-ee22621dd758?auto=format&fit=crop&w=600&q=80"
+  },
+  {
+    "id": "PROD-105",
+    "name": "Simpson Strong-Tie SDWS Structural Wood Screws (6-Inch, 50-Pack)",
+    "brand": "Simpson Strong-Tie",
+    "category": "Fasteners & Masonry Anchors",
+    "price": 42.5,
+    "rating": 4.9,
+    "review_count": 278,
+    "stock": 110,
+    "sku": "SST-SDWS22600DB-R50",
+    "description": "Code-approved structural fasteners designed to replace traditional 1/2-inch lag screws and through-bolts in deck ledgers, beam multi-ply laminations, and heavy timber framing without pre-drilling.",
+    "key_specs": {
+      "Length": "6 inches",
+      "Diameter": "0.220 inch",
+      "Drive Type": "T40 6-Lobe Star Drive",
+      "Coating": "Double-barrier corrosion resistant (ACQ approved)",
+      "Head Style": "Low-profile washer head",
+      "Code Evaluation": "ICC-ES ESR-3046 / Deck Ledger Certified",
+      "Quantity": "50 screws per box"
+    },
+    "features": [
+      "Patented SawTooth point eliminates pre-drilling and splitting wood",
+      "Bold thread design generates maximum holding power and tension clamping",
+      "Low-profile washer head seats flush without countersinking",
+      "Approved for exterior treated lumber and deck construction"
+    ],
+    "pros": [
+      "Zero pre-drilling required in yellow pine or Douglas fir",
+      "T40 star drive eliminates cam-out and stripped heads",
+      "Building inspector friendly with head stamps verifying length and code"
+    ],
+    "cons": [
+      "Requires high-torque impact driver to drive 6-inch length",
+      "Premium price compared to basic carriage bolts"
+    ],
+    "reviews": [
+      {
+        "author": "Greg N., Deck Specialist",
+        "rating": 5,
+        "verified": true,
+        "date": "2026-08-19",
+        "title": "Never drilling lag holes again",
+        "comment": "Ledger attachment passed municipal inspection first try. Drove 50 screws into rim joists in 15 minutes with my M18 impact. Not a single snapped head."
+      },
+      {
+        "author": "Alan W., Post-and-Beam Builder",
+        "rating": 5,
+        "verified": true,
+        "date": "2026-09-30",
+        "title": "Holds massive 6x6 post caps tight",
+        "comment": "The washer head clamps down framing members flush. The T40 bit provided in the pack lasts the whole box."
+      }
+    ],
+    "qa": [
+      {
+        "q": "Do I need to pre-drill into treated 2x10 lumber?",
+        "a": "No, the SawTooth point is engineered to self-drill through treated lumber without splitting."
+      },
+      {
+        "q": "Is this code compliant for deck ledger boards?",
+        "a": "Yes, Simpson SDWS screws are code listed under ICC-ES ESR-3046 specifically for deck ledger-to-rim board connections."
+      }
+    ],
+    "image_url": "https://images.unsplash.com/photo-1581783342308-f792dbdd27c5?auto=format&fit=crop&w=600&q=80"
+  },
+  {
+    "id": "PROD-106",
+    "name": "Tapcon 1/4\" x 3-1/4\" Hex-Head Concrete Anchors (75-Pack)",
+    "brand": "Tapcon",
+    "category": "Fasteners & Masonry Anchors",
+    "price": 28.75,
+    "rating": 4.6,
+    "review_count": 395,
+    "stock": 85,
+    "sku": "TPC-24385-75",
+    "description": "Original masonry screw anchors that tap threads directly into concrete, brick, and block. Features Climaseal coating for corrosion protection in indoor/outdoor commercial applications.",
+    "key_specs": {
+      "Diameter": "1/4 inch",
+      "Length": "3-1/4 inch",
+      "Head Style": "5/16 inch Slotted Hex Washer Head",
+      "Material": "Hardened Carbon Steel",
+      "Finish": "Blue Climaseal Coating",
+      "Required Drill Bit": "3/16 inch Masonry Drill Bit (included)",
+      "Min Embedment": "1 inch",
+      "Box Quantity": "75 anchors + 1 drill bit"
+    },
+    "features": [
+      "Advanced thread design with high-low threads cuts cleanly into masonry",
+      "No sleeve or shield required for installation",
+      "Removable fastener design allows repositioning of sill plates and brackets",
+      "Complies with building codes for anchoring wood sill plates and electrical boxes"
+    ],
+    "pros": [
+      "Fast installation with included drill bit",
+      "Removable if brackets or studs need adjusting",
+      "Strong shear rating in concrete slab"
+    ],
+    "cons": [
+      "Must blow all concrete dust out of hole before driving or anchor may bind early",
+      "Do not over-torque with an oversized impact or head can shear off"
+    ],
+    "reviews": [
+      {
+        "author": "Rick C., Basement Finishing Pro",
+        "rating": 5,
+        "verified": true,
+        "date": "2026-09-02",
+        "title": "Anchored 120 ft of treated bottom plates in 2 hours",
+        "comment": "Tip: Always drill 1/2 inch deeper than the screw length and blow the hole clean. When you do that, Tapcons pull bottom plates tight against uneven slab floors every time."
+      },
+      {
+        "author": "Mario V., HVAC Technician",
+        "rating": 4,
+        "verified": true,
+        "date": "2026-10-10",
+        "title": "Great for condenser pads and duct straps",
+        "comment": "Used these to fasten mini-split heat pump wall brackets to brick veneer. Solid hold, just make sure not to strip the masonry hole."
+      }
+    ],
+    "qa": [
+      {
+        "q": "What size drill bit is needed?",
+        "a": "A 3/16\" carbide masonry drill bit is required (one is conveniently included inside the box)."
+      },
+      {
+        "q": "Can these be used into hollow cinder block?",
+        "a": "Yes, Tapcons can be used in hollow block, brick, or solid poured concrete. Ensure minimum 1-inch embedment."
+      }
+    ],
+    "image_url": "https://images.unsplash.com/photo-1586864387789-628af9feed72?auto=format&fit=crop&w=600&q=80"
+  },
+  {
+    "id": "PROD-107",
+    "name": "3M 6502QL Rugged Comfort Half Facepiece Respirator (Quick Latch)",
+    "brand": "3M",
+    "category": "Safety & Jobsite PPE",
+    "price": 31.99,
+    "rating": 4.8,
+    "review_count": 420,
+    "stock": 60,
+    "sku": "3M-6502QL-M",
+    "description": "Professional silicone half-face respirator with Quick Latch mechanism that allows drop-down opening with one hand to talk or drink without taking off hard hat or safety glasses.",
+    "key_specs": {
+      "Facepiece Material": "Resilient Silicone",
+      "Latch System": "Quick Latch Drop Down",
+      "Filter Connection": "Bayonet Mount (Compatible with 2091, 2097, 60926, 6001 series)",
+      "Standard": "NIOSH Approved",
+      "Size": "Medium (Fits 85% of adults)",
+      "Cool Flow Valve": "Yes (Exhalation Valve directs moisture downward)"
+    },
+    "features": [
+      "Quick Latch mechanism for easy one-handed on/off during breaks",
+      "Silicone comfort seal conforms to face without harsh pressure points",
+      "Cool Flow exhalation valve reduces heat buildup and lens fogging",
+      "Low profile design provides wide field of view with safety glasses"
+    ],
+    "pros": [
+      "Quick latch allows talking on phone or radio without removing entire harness",
+      "Silicone is soft on skin and easy to wash clean at the end of the day",
+      "Doesn't fog up safety glasses"
+    ],
+    "cons": [
+      "Filters/cartridges sold separately depending on application (silica vs paint)",
+      "Beards break seal (OSHA compliant face fit requires clean shave)"
+    ],
+    "reviews": [
+      {
+        "author": "Tyler B., Demolition & Tile Removal",
+        "rating": 5,
+        "verified": true,
+        "date": "2026-08-25",
+        "title": "OSHA silica compliance made easy",
+        "comment": "Paired with 3M 2097 P100 pink pancake filters for dry concrete grinding. The quick latch is ingenious—you flip the clip, mask drops to your chest so you can talk to the foreman, then flip back up and seal is restored."
+      },
+      {
+        "author": "Dan H., Drywall Finisher",
+        "rating": 5,
+        "verified": true,
+        "date": "2026-10-09",
+        "title": "Doesn't fog my safety glasses!",
+        "comment": "Standard N95 paper masks always fog my glasses when sanding mud. This 3M silicone mask vents downwards. I'll never wear disposable paper masks again."
+      }
+    ],
+    "qa": [
+      {
+        "q": "Does this protect against crystalline silica dust when cutting concrete?",
+        "a": "Yes, when paired with 3M P100 filters (such as 3M 2091 or 2097), it meets OSHA Table 1 respiratory requirements for silica dust."
+      },
+      {
+        "q": "Are filters included?",
+        "a": "This is the facepiece only. You must purchase 3M bayonet filters (P100 for particulate/dust or organic vapor cartridges for chemicals) based on your work task."
+      }
+    ],
+    "image_url": "https://images.unsplash.com/photo-1584634731339-252c581abfc5?auto=format&fit=crop&w=600&q=80"
+  },
+  {
+    "id": "PROD-108",
+    "name": "Klein Tools 60400 Vented Hard Hat with Rechargeable Headlamp (Class C)",
+    "brand": "Klein Tools",
+    "category": "Safety & Jobsite PPE",
+    "price": 54.95,
+    "rating": 4.7,
+    "review_count": 215,
+    "stock": 42,
+    "sku": "KLN-60400-WHT",
+    "description": "Premium industrial cap-style hard hat equipped with adjustable side vents for hot weather, padded suspension with sweatband, and a dedicated front/rear mount slot with included rechargeable LED headlamp.",
+    "key_specs": {
+      "Type / Class": "Type 1, Class C (Vented)",
+      "Certification": "ANSI/ISEA Z89.1-2014, CSA Z94.1-15",
+      "Suspension": "4-Point Ratchet Suspension with Pivot Adjustment",
+      "Ventilation": "Adjustable Side Sliding Vents (Open/Close)",
+      "Headlamp Included": "Yes (300-Lumen USB-C Rechargeable)",
+      "Accessory Slots": "Universal slots for hearing protection & face shields",
+      "Weight": "1.25 lbs"
+    },
+    "features": [
+      "Slide vents can be opened for maximum airflow or closed to seal out rain",
+      "Integrated front and rear accessory mounts—no straps needed for headlamp",
+      "Soft padded sweatband with evaporative cooling fabric",
+      "One-handed ratchet knob adjustment fits sizes 6-1/2 to 8"
+    ],
+    "pros": [
+      "Sliding vents make summer roofing and framing bearable",
+      "Included headlamp clicks right into the shell—no rubber bands sliding off",
+      "Very comfortable top pad and sweatband"
+    ],
+    "cons": [
+      "Class C vented hard hats do NOT provide electrical shock protection (electricians should buy Class E non-vented)",
+      "Slightly heavier than minimalist standard shells"
+    ],
+    "reviews": [
+      {
+        "author": "Brian K., Commercial Roofer",
+        "rating": 5,
+        "verified": true,
+        "date": "2026-07-18",
+        "title": "Summer lifesaver on 95-degree black roofs",
+        "comment": "Opening those vents allows air to circulate over your scalp. The ratchet knob works even with thick leather work gloves on."
+      },
+      {
+        "author": "Kevin D., Structural Welder",
+        "rating": 4,
+        "verified": true,
+        "date": "2026-09-12",
+        "title": "Headlamp mount is solid",
+        "comment": "Headlamp stays put and charges quickly with USB-C. Just remember this is Class C (vented) so don't wear it near high voltage service panels."
+      }
+    ],
+    "qa": [
+      {
+        "q": "Is this hard hat approved for electrical work near live circuits?",
+        "a": "No. Because it has vents, it is rated ANSI Class C (Conductive) with zero electrical protection. For electrical work, select a Class E (Electrical, non-vented) helmet."
+      },
+      {
+        "q": "Can I attach earmuff hearing protection?",
+        "a": "Yes, it has universal accessory slots on both sides compatible with 3M, Howard Leight, and Klein earmuffs."
+      }
+    ],
+    "image_url": "https://images.unsplash.com/photo-1578575437130-527eed3abbec?auto=format&fit=crop&w=600&q=80"
+  },
+  {
+    "id": "PROD-109",
+    "name": "Quikrete 5000 High Early Strength Commercial Concrete Mix (80 lb Bag)",
+    "brand": "Quikrete",
+    "category": "Heavy Materials & Adhesives",
+    "price": 8.45,
+    "rating": 4.8,
+    "review_count": 680,
+    "stock": 250,
+    "sku": "QKT-1007-80",
+    "description": "Commercial-grade blend of stone gravel, sand, and high early strength Portland cement. Designed to reach 2,500 PSI in just 3 days and 5,000 PSI at 28 days for heavy-duty footings, slabs, and post settings.",
+    "key_specs": {
+      "Weight": "80 lbs per bag",
+      "Compressive Strength": "2,500 PSI at 3 days; 5,000 PSI at 28 days",
+      "Coverage": "Yields approx. 0.60 cu ft per 80 lb bag",
+      "Standard Compliance": "ASTM C387 commercial grade specifications",
+      "Cure Time": "Walk on in 10-12 hours; vehicle traffic in 3 days",
+      "Application Depth": "2 inches or greater"
+    },
+    "features": [
+      "Twice the compressive strength of standard 2,500 PSI residential concrete",
+      "Fast early strength gain allows rapid jobsite turnaround",
+      "Ideal for post settings, steps, footings, driveways, and equipment pads",
+      "Simply add approx. 3 quarts of clean potable water per bag"
+    ],
+    "pros": [
+      "Handles heavy vehicle loads and heavy machinery pads",
+      "Sets fast so forms can be stripped earlier",
+      "Smooth finishing consistency with power trowel or mag float"
+    ],
+    "cons": [
+      "80 lb bags are heavy—proper lifting technique required",
+      "Sets faster than standard mix, so work quickly on hot days"
+    ],
+    "reviews": [
+      {
+        "author": "Marcus V., Foundation Contractor",
+        "rating": 5,
+        "verified": true,
+        "date": "2026-09-08",
+        "title": "Only mix we use for commercial pole barn footings",
+        "comment": "Regular 2500 PSI mix takes weeks to cure before you can set heavy steel posts. Quikrete 5000 reaches structural strength in 72 hours. Outstanding consistency."
+      },
+      {
+        "author": "Brett M., Fence & Gate Installer",
+        "rating": 5,
+        "verified": true,
+        "date": "2026-10-19",
+        "title": "Great for heavy cantilever gate posts",
+        "comment": "Mixed 6 bags in a wheelbarrow for an 8x8 steel gate post. Rock hard by next morning with minimal shrinkage cracking."
+      }
+    ],
+    "qa": [
+      {
+        "q": "How many bags do I need to pour a 10x10 foot patio slab 4 inches deep?",
+        "a": "A 10x10 slab at 4 inches depth is approx. 33.3 cubic feet (1.23 cubic yards). Since each 80 lb bag yields 0.60 cu ft, you will need 56 bags (plus 10% for waste = 62 bags)."
+      },
+      {
+        "q": "How much water is added per bag?",
+        "a": "Add approximately 3 quarts (6 pints) of clean water per 80 lb bag. Do not over-water, as excess water reduces final PSI."
+      }
+    ],
+    "image_url": "https://images.unsplash.com/photo-1518709268805-4e9042af9f23?auto=format&fit=crop&w=600&q=80"
+  },
+  {
+    "id": "PROD-110",
+    "name": "DAP DynaGrip Heavy Duty Max Subfloor & Construction Adhesive (28 oz Cartridge)",
+    "brand": "DAP",
+    "category": "Heavy Materials & Adhesives",
+    "price": 12.98,
+    "rating": 4.7,
+    "review_count": 165,
+    "stock": 95,
+    "sku": "DAP-27514",
+    "description": "Premium polyurethane-hybrid construction adhesive delivering instant grab and extreme strength on wet, frozen, and treated lumber. Engineered to prevent squeaky subfloors and bond stone, masonry, and metal.",
+    "key_specs": {
+      "Cartridge Size": "28 fl oz (Requires large quart caulking gun)",
+      "Base Chemistry": "Hybrid Polyurethane Elastomeric Polymer",
+      "Service Temperature": "-40°F to 200°F",
+      "Application Temp Range": "0°F to 120°F (All-Weather)",
+      "Cure Time": "Full cure 24 hours",
+      "Subfloor Standard": "Exceeds ASTM D3498 and APA AFG-01 specs",
+      "VOC Compliance": "Low VOC, Meets SCAQMD"
+    },
+    "features": [
+      "Bonds to wet, frozen, and pressure-treated lumber without losing adhesion",
+      "Instant high-grab formula prevents panel sag and subfloor squeaks",
+      "Flexible bond line expands and contracts with framing lumber shifts",
+      "Gun-friendly consistency even in freezing sub-zero winter temperatures"
+    ],
+    "pros": [
+      "Stops floor squeaks dead in their tracks",
+      "Guns smoothly even on cold 20°F mornings",
+      "Unmatched grip on OSB, Advantech, and wet studs"
+    ],
+    "cons": [
+      "Requires heavy-duty 28 oz quart-size caulking gun (not 10 oz standard gun)",
+      "Very tough to clean off skin if you don't wear gloves"
+    ],
+    "reviews": [
+      {
+        "author": "Nate T., Custom Home Framer",
+        "rating": 5,
+        "verified": true,
+        "date": "2026-08-30",
+        "title": "Zero floor squeak callbacks in 3 years",
+        "comment": "We glue every sheet of 3/4 tongue-and-groove OSB subfloor. This DAP glue grips even when it rained the night before and the joists are damp. Never had a floor squeak warranty call."
+      },
+      {
+        "author": "Gary L., Remodeler",
+        "rating": 4,
+        "verified": true,
+        "date": "2026-09-17",
+        "title": "Awesome bond, buy mineral spirits for cleanup",
+        "comment": "Once it cures, you have to chip it off with a cold chisel. Wear nitrile gloves when applying because it will stick to your hands for days."
+      }
+    ],
+    "qa": [
+      {
+        "q": "Can this adhesive be applied to wet or rain-soaked joists?",
+        "a": "Yes, DAP DynaGrip Heavy Duty Max is formulated to displace surface moisture and bond to wet or frozen framing."
+      },
+      {
+        "q": "Will this fit in a normal 10 oz caulk gun?",
+        "a": "No, this is a 28 oz commercial contractor cartridge and requires a 28/30 oz quart-size caulking gun."
+      }
+    ],
+    "image_url": "https://images.unsplash.com/photo-1621905252507-b35492cc74b4?auto=format&fit=crop&w=600&q=80"
+  },
+  {
+    "id": "PROD-111",
+    "name": "Stabila 48\" & 24\" Type 196 Heavy-Duty Magnetic Box Beam Level Set",
+    "brand": "Stabila",
+    "category": "Measurement & Layout",
+    "price": 289.0,
+    "rating": 5.0,
+    "review_count": 92,
+    "stock": 16,
+    "sku": "STB-37824",
+    "description": "German-engineered professional box beam levels with rare-earth magnets and certified lifetime vial accuracy. Ribbed reinforced aluminum frame withstands tough commercial jobsites and drops.",
+    "key_specs": {
+      "Lengths Included": "48-inch and 24-inch levels",
+      "Frame Material": "Reinforced Aluminum Box Beam with Shock-Absorbing End Caps",
+      "Accuracy": "±1/32\" over 72 inches (0.5 mm/m) in normal & reverse positions",
+      "Vials": "Locked-in acrylic glass vials (1 plumb, 1 level)",
+      "Magnets": "Flush-mounted Rare-Earth Neodymium Magnets",
+      "Country of Origin": "Germany",
+      "Warranty": "Lifetime Accuracy Guarantee"
+    },
+    "features": [
+      "Certified accuracy for life—vials never need recalibration or adjustment",
+      "Flush-mounted rare earth magnets are 5X stronger than standard strip magnets",
+      "Removable rubber end caps with anti-slip wall grips for marking flush",
+      "Smooth electrostatic powder coating cleans easily of concrete and mortar splatter"
+    ],
+    "pros": [
+      "Stays stuck to steel studs hands-free even under vibration",
+      "Vials are crystal clear from any angle with no parallax error",
+      "Survives 6-foot falls off ladders without losing calibration"
+    ],
+    "cons": [
+      "High investment cost, but lasts an entire career",
+      "Rare earth magnets pick up steel shavings if not wiped down"
+    ],
+    "reviews": [
+      {
+        "author": "Patrick M., Steel Stud Framer",
+        "rating": 5,
+        "verified": true,
+        "date": "2026-07-14",
+        "title": "Magnets are insanely strong",
+        "comment": "You can stick the 48-inch level to a 20-gauge steel stud and bang on the track with a framing hammer—the level does not slide down or budge. Best levels on earth."
+      },
+      {
+        "author": "Sean O., Finish Carpenter",
+        "rating": 5,
+        "verified": true,
+        "date": "2026-09-11",
+        "title": "Absolute precision for door hanging",
+        "comment": "Hang 8-foot solid core doors and they swing like a dream. Lifetime warranty is real; Stabila replaced my buddy's 10-year-old level with no questions asked."
+      }
+    ],
+    "qa": [
+      {
+        "q": "What happens if the level is dropped and the vial becomes inaccurate?",
+        "a": "Stabila guarantees accuracy for the lifetime of the tool. If the vial ever fails or becomes inaccurate under normal use, Stabila replaces the level."
+      }
+    ],
+    "image_url": "https://images.unsplash.com/photo-1581092335397-9583fe92d232?auto=format&fit=crop&w=600&q=80"
+  },
+  {
+    "id": "PROD-112",
+    "name": "Estwing 22 oz Framing Hammer with Steel Forged Shock Reduction Grip",
+    "brand": "Estwing",
+    "category": "Hand Tools & Demolition",
+    "price": 44.95,
+    "rating": 4.9,
+    "review_count": 610,
+    "stock": 70,
+    "sku": "EST-E3-22SM",
+    "description": "Solid forged American steel framing hammer with milled waffle face to prevent slippage on 16d nails. Patented nylon vinyl shock reduction grip reduces impact vibrations by up to 70%.",
+    "key_specs": {
+      "Weight": "22 oz head",
+      "Overall Length": "16 inches",
+      "Face Style": "Milled Waffle Face",
+      "Claw Type": "Straight Rip Claw (for prying and demolition)",
+      "Handle Construction": "Solid 1-piece forged steel with molded Shock-Reduction Grip",
+      "Country of Origin": "USA"
+    },
+    "features": [
+      "1-piece solid steel head and handle eliminates broken wooden handle hazards",
+      "Milled checkered face bites into nail heads to prevent glanced blows",
+      "Straight rip claw easily wedges between 2x4s and lifts stubborn subflooring",
+      "Shock reduction grip reduces golfer/tennis elbow vibrations"
+    ],
+    "pros": [
+      "Indestructible one-piece forged steel build",
+      "Rip claw doubles as a pry bar and demolition axe",
+      "Perfect balance for driving 3.5\" framing nails in two hits"
+    ],
+    "cons": [
+      "Milled face will mark finish trim (framing and demo use only)",
+      "Heavier swing than titanium hammers if swinging 8 hours straight"
+    ],
+    "reviews": [
+      {
+        "author": "Hank E., Commercial Framer",
+        "rating": 5,
+        "verified": true,
+        "date": "2026-08-01",
+        "title": "Passed down my father's 30-year-old Estwing, bought this as my second",
+        "comment": "Estwings are indestructible. When you need to persuade a stubborn double top plate into line, this 22 oz hammer has the heft to do it."
+      },
+      {
+        "author": "Chris W., Demolition Crew",
+        "rating": 5,
+        "verified": true,
+        "date": "2026-09-23",
+        "title": "Straight claw is lethal for tearing down drywall and studs",
+        "comment": "The straight claw digs right into framing lumber for prying. The waffle face ensures you never slip off a nail head in the rain."
+      }
+    ],
+    "qa": [
+      {
+        "q": "Can this be used for trim carpentry or molding?",
+        "a": "No, the milled waffle face will dimple and damage finish wood. For trim, look for a 16 oz smooth-faced finish hammer."
+      }
+    ],
+    "image_url": "https://images.unsplash.com/photo-1530124566582-a618bc2615dc?auto=format&fit=crop&w=600&q=80"
+  },
+  {
+    "id": "PROD-201",
+    "name": "Prosoco Sure Klean 600 Heavy Duty Mortar & Masonry Cleaner (1 Gallon)",
+    "brand": "Prosoco",
+    "category": "Commercial Cleaning & Jobsite Prep",
+    "price": 38.5,
+    "rating": 4.8,
+    "review_count": 145,
+    "stock": 50,
+    "sku": "PSC-SK600-1G",
+    "description": "Specially formulated acidic cleaner for new commercial brick, tile, and concrete masonry surfaces. Dissolves stubborn mortar smears, construction dirt, and efflorescence without etching brick faces.",
+    "visual_profile": {
+      "dominant_colors": [
+        "white",
+        "blue",
+        "yellow"
+      ],
+      "packaging_type": "chemical_jug",
+      "keywords": [
+        "bottle",
+        "jug",
+        "cleaner",
+        "liquid",
+        "prosoco",
+        "plastic container",
+        "handle"
+      ]
+    },
+    "key_specs": {
+      "Volume": "1 Gallon (3.78 L)",
+      "Dilution Ratio": "4:1 to 6:1 with potable water",
+      "Coverage": "Up to 1,000 sq ft per gallon diluted",
+      "Target Substrates": "Brick, Unglazed Tile, Structural Concrete, Pavers",
+      "Active Chemistry": "Inhibited organic/inorganic acid blend",
+      "Odor": "Mild acidic (outdoor / ventilated use required)"
+    },
+    "features": [
+      "Removes mortar smears, efflorescence, and jobsite grime quickly",
+      "Buffered formulation prevents bleach-out and burn marks on red brick",
+      "Safer alternative to raw unbuffered muriatic acid",
+      "Rinses clean with pressure washer or cold water hose"
+    ],
+    "pros": [
+      "Dissolves hardened mortar haze in minutes without scrubbing",
+      "Doesn't discolor mortar joints or brick faces",
+      "High dilution ratio makes one gallon go a very long way"
+    ],
+    "cons": [
+      "Must wear full PPE (acid-resistant gloves, goggles, respirator)",
+      "Cannot be used on polished marble or limestone"
+    ],
+    "reviews": [
+      {
+        "author": "Tony B., Commercial Masonry Contractor",
+        "rating": 5,
+        "verified": true,
+        "date": "2026-09-18",
+        "title": "Kills mortar haze without bleaching the brick",
+        "comment": "Far superior to raw muriatic acid. Cleaned 4,000 sq ft of red brick veneer after a sloppy mortar wash. The efflorescence dissolved right off and left crisp mortar joints."
+      },
+      {
+        "author": "Marcus E., Restoration Specialist",
+        "rating": 5,
+        "verified": true,
+        "date": "2026-10-04",
+        "title": "Standard for post-construction cleanup",
+        "comment": "Diluted 5 to 1 in a plastic pump sprayer. Dwell time 5 minutes, quick brush, pressure wash rinse. Cut our post-construction cleaning time in half."
+      },
+      {
+        "author": "Brian L., Landscaper & Pavers",
+        "rating": 4,
+        "verified": true,
+        "date": "2026-10-22",
+        "title": "Wear gloves and protect glass windows",
+        "comment": "Works great on paver efflorescence. Just make sure to cover low-e window glass and plants nearby as acid mist can etch."
+      }
+    ],
+    "qa": [
+      {
+        "q": "Can I use this indoors on a fireplace?",
+        "a": "Only with extreme cross-ventilation. Because it contains acidic chemistry, outdoor or heavily ventilated commercial spaces are recommended."
+      },
+      {
+        "q": "Does it harm plants or landscaping?",
+        "a": "Pre-wet and protect all surrounding shrubs and sod with plastic sheeting, and rinse thoroughly with clean water."
+      }
+    ],
+    "image_url": "https://images.unsplash.com/photo-1584820927498-cfe5211fd8bf?auto=format&fit=crop&w=600&q=80"
+  },
+  {
+    "id": "PROD-202",
+    "name": "Simple Green Crystal Industrial Cleaner & Heavy Degreaser (1 Gallon)",
+    "brand": "Simple Green",
+    "category": "Commercial Cleaning & Jobsite Prep",
+    "price": 24.95,
+    "rating": 4.7,
+    "review_count": 230,
+    "stock": 75,
+    "sku": "SG-CRYSTAL-1G",
+    "description": "Fragrance-free, color-free industrial strength cleaner engineered for commercial construction jobsites, tool maintenance, and slab oil removal. NSF certified for sensitive post-construction environments.",
+    "visual_profile": {
+      "dominant_colors": [
+        "clear",
+        "white",
+        "green",
+        "blue"
+      ],
+      "packaging_type": "chemical_jug",
+      "keywords": [
+        "clear jug",
+        "degreaser",
+        "cleaner",
+        "simple green",
+        "bottle",
+        "plastic jug"
+      ]
+    },
+    "key_specs": {
+      "Volume": "1 Gallon",
+      "Appearance": "Colorless, Unscented Liquid",
+      "Flash Point": "Non-flammable",
+      "VOC Level": "Meets SCAQMD clean air guidelines",
+      "Biodegradable": "Yes",
+      "NSF Category": "A1, B1 (food & healthcare compliant)"
+    },
+    "features": [
+      "Cuts heavy equipment hydraulic fluid, grease, and adhesive residue",
+      "No artificial fragrances or dyes—leaves zero sticky residue on subfloors",
+      "Safe on concrete, stainless steel, vinyl, tools, and rubber hoses",
+      "Concentrated formula yields up to 10 gallons of general cleaner"
+    ],
+    "pros": [
+      "Zero chemical perfumes, ideal for occupied hospital/office remodels",
+      "Removes oil and tire marks from fresh concrete garage slabs",
+      "Non-corrosive to tool bodies and aluminum scaffolding"
+    ],
+    "cons": [
+      "Requires mechanical agitation or scrub brush on deep petroleum stains",
+      "Not designed for removing cured epoxy or heavy mortar"
+    ],
+    "reviews": [
+      {
+        "author": "Sarah H., Post-Construction Cleaning Lead",
+        "rating": 5,
+        "verified": true,
+        "date": "2026-08-14",
+        "title": "Best for commercial tenant turn-overs",
+        "comment": "Used in a medical building final handover where fragrances are banned. Lifted tape residue, boot scuffs, and drywall dust haze from sealed concrete without leaving any smell."
+      },
+      {
+        "author": "Edgar M., Equipment Yard Mechanic",
+        "rating": 5,
+        "verified": true,
+        "date": "2026-09-29",
+        "title": "Washes grease off skid steers and power trowels",
+        "comment": "Spray on concrete equipment before pressure washing. Cuts thick road film and grease without eating wiring harnesses."
+      }
+    ],
+    "qa": [
+      {
+        "q": "Can I prep concrete floors with this before laying adhesive?",
+        "a": "Yes! Simple Green Crystal has no oils or dyes, making it ideal for degreasing subfloors before laying floor adhesive or epoxy."
+      }
+    ],
+    "image_url": "https://images.unsplash.com/photo-1585421514738-01798e348b17?auto=format&fit=crop&w=600&q=80"
+  },
+  {
+    "id": "PROD-203",
+    "name": "Ridgid 14 Gal. 6.0 Peak HP Wet/Dry Vac with Certified OSHA HEPA Filtration",
+    "brand": "Ridgid",
+    "category": "Commercial Cleaning & Jobsite Prep",
+    "price": 189.0,
+    "rating": 4.9,
+    "review_count": 310,
+    "stock": 25,
+    "sku": "RDG-1400RV-HEPA",
+    "description": "Commercial OSHA Table 1 compliant wet/dry vacuum engineered for airborne silica dust extraction, drywall sanding, and concrete floor slurry cleanup. Features 6.0 peak HP motor and 99.97% HEPA certified filter.",
+    "visual_profile": {
+      "dominant_colors": [
+        "orange",
+        "black",
+        "grey"
+      ],
+      "packaging_type": "machinery_drum",
+      "keywords": [
+        "shop vac",
+        "vacuum",
+        "ridgid",
+        "drum",
+        "orange drum",
+        "hose",
+        "wet dry vac",
+        "wheels"
+      ]
+    },
+    "key_specs": {
+      "Motor Power": "6.0 Peak HP",
+      "Drum Capacity": "14 Gallons",
+      "Air Flow (CFM)": "143 CFM",
+      "Filtration": "Certified HEPA (99.97% at 0.3 microns)",
+      "OSHA Compliance": "Meets 29 CFR 1926.1153 Table 1 for Respirable Crystalline Silica",
+      "Hose Diameter": "2-1/2 inch Tug-A-Long locking hose",
+      "Cord Length": "20 ft Commercial Grade"
+    },
+    "features": [
+      "Captures fine drywall dust and masonry silica without clogging",
+      "Integrated filter cleaning shaker mechanism extends filter lifespan",
+      "Large drain port for fast liquid discharge after wet floor grinding",
+      "Heavy duty 360-degree casters roll over cords and framing scrap"
+    ],
+    "pros": [
+      "Zero dust exhaust—keeps indoor air completely clean",
+      "Massive suction power for slurry and demolition debris",
+      "Passes commercial jobsite OSHA safety inspections"
+    ],
+    "cons": [
+      "Replacement certified HEPA filter cartridges are expensive",
+      "Bulky unit takes up significant van/truck bed space"
+    ],
+    "reviews": [
+      {
+        "author": "Ken V., Flooring & Concrete Grinder",
+        "rating": 5,
+        "verified": true,
+        "date": "2026-09-12",
+        "title": "Passed OSHA inspection on high-rise concrete prep",
+        "comment": "Hooked up to my 7-inch diamond cup grinder while prepping slab for vinyl plank. Not a single cloud of silica dust escaped. The HEPA filter seal is air tight."
+      },
+      {
+        "author": "Mike O., Drywall & Remodel Pro",
+        "rating": 5,
+        "verified": true,
+        "date": "2026-10-18",
+        "title": "Never going back to standard shop vacs",
+        "comment": "Regular shop vac filters blow superfine sheetrock dust right out the exhaust port. This Ridgid HEPA vac traps 100% of it. The 14-gallon capacity holds a whole floor's worth of mess."
+      }
+    ],
+    "qa": [
+      {
+        "q": "Does this vacuum meet OSHA requirements for concrete grinding?",
+        "a": "Yes, when paired with the included HEPA filter and fleece collection bag, it meets OSHA Table 1 requirements for respirable crystalline silica."
+      }
+    ],
+    "image_url": "https://images.unsplash.com/photo-1558317374-067fb5f30001?auto=format&fit=crop&w=600&q=80"
+  },
+  {
+    "id": "PROD-204",
+    "name": "Floor Guard Heavy Oil-Based Sweeping Compound (50 lb Drum)",
+    "brand": "Floor Guard",
+    "category": "Commercial Cleaning & Jobsite Prep",
+    "price": 32.0,
+    "rating": 4.5,
+    "review_count": 88,
+    "stock": 40,
+    "sku": "FLG-SC50-OIL",
+    "description": "Contractor-grade oil-based sawdust sweeping compound designed to trap heavy construction dust, concrete powder, and grit on unfinished concrete slabs and subfloors during rough sweeps.",
+    "visual_profile": {
+      "dominant_colors": [
+        "red",
+        "brown",
+        "white",
+        "black"
+      ],
+      "packaging_type": "heavy_drum",
+      "keywords": [
+        "drum",
+        "barrel",
+        "sweeping compound",
+        "sawdust",
+        "container",
+        "floor cleaner"
+      ]
+    },
+    "key_specs": {
+      "Weight": "50 lbs (22.7 kg)",
+      "Base Material": "Kiln-dried hardwood sawdust impregnated with refined mineral oils",
+      "Substrate Use": "Unfinished concrete slabs, rough wood subfloors, warehouse floors",
+      "Color": "Red / Dark Cedar"
+    },
+    "features": [
+      "Traps abrasive concrete dust and prevents airborne plume while pushing brooms",
+      "Covers up to 25,000 square feet per 50 lb drum",
+      "Leaves concrete slabs clean and ready for flooring underlayment",
+      "Red color clearly shows sweep lines so no areas are missed"
+    ],
+    "pros": [
+      "Stops dust storms when sweeping rough concrete slabs",
+      "Economical bulk size for big residential and commercial jobs",
+      "Picks up tiny nails, screws, and metal shavings with ease"
+    ],
+    "cons": [
+      "Oil base should NOT be used on finished hardwood, carpet, or porous unsealed marble",
+      "50 lb drum is awkward to lift into tall trucks"
+    ],
+    "reviews": [
+      {
+        "author": "Bill T., Commercial Superintendent",
+        "rating": 5,
+        "verified": true,
+        "date": "2026-08-20",
+        "title": "Mandatory on my jobsites at the end of every day",
+        "comment": "Sweeping bare concrete without compound fills the entire structure with clouds of dust. Scatter a shovel full of this, push with a 36-inch broom, and the floor is spotless."
+      },
+      {
+        "author": "Hector C., General Laborer",
+        "rating": 4,
+        "verified": true,
+        "date": "2026-09-15",
+        "title": "Works great, remember it's for unfinished floors only",
+        "comment": "Great product for rough slabs. Just remember to use wax-based compound if you are sweeping finished hardwood floors."
+      }
+    ],
+    "qa": [
+      {
+        "q": "Can I use this on luxury vinyl tile or finished wood?",
+        "a": "No, oil-based compound can leave an oily film on finished flooring. For finished wood or LVT, use wax-based sweeping compound instead."
+      }
+    ],
+    "image_url": "https://images.unsplash.com/photo-1628177142898-93e36e4e3a50?auto=format&fit=crop&w=600&q=80"
+  },
+  {
+    "id": "PROD-205",
+    "name": "Rust-Oleum Heavy Duty Clean & Etch Concrete Prep Solution (1 Gallon)",
+    "brand": "Rust-Oleum",
+    "category": "Commercial Cleaning & Jobsite Prep",
+    "price": 22.98,
+    "rating": 4.4,
+    "review_count": 120,
+    "stock": 60,
+    "sku": "ROL-CLEANETCH-1G",
+    "description": "Two-in-one chemical cleaner and acid etch solution for bare concrete floors. Removes light grease, opens concrete pores, and creates an anchor profile for epoxy coatings and tile mortars.",
+    "visual_profile": {
+      "dominant_colors": [
+        "white",
+        "blue",
+        "yellow"
+      ],
+      "packaging_type": "chemical_jug",
+      "keywords": [
+        "bottle",
+        "jug",
+        "rustoleum",
+        "etch",
+        "cleaner",
+        "plastic container"
+      ]
+    },
+    "key_specs": {
+      "Volume": "1 Gallon",
+      "Coverage": "200 to 250 sq ft per gallon",
+      "Composition": "Phosphoric acid blend with specialized surfactants",
+      "Dwell Time": "10-15 minutes foaming action",
+      "Neutralization": "Rinse thoroughly with clean water until pH is neutral"
+    },
+    "features": [
+      "Cleans and etches in one step to ensure maximum coating adhesion",
+      "Low odor compared to traditional muriatic acid",
+      "Visible foaming reaction verifies concrete pores are opening",
+      "Prevents peeling, flaking, and de-bonding of paints and adhesives"
+    ],
+    "pros": [
+      "Much milder scent and safer to handle than muriatic acid",
+      "Foams vigorously so you know it is actively working",
+      "Leaves concrete with a uniform 100-grit sandpaper texture"
+    ],
+    "cons": [
+      "Must be neutralized and thoroughly dried before applying moisture-sensitive coatings",
+      "Will not etch concrete that has an existing commercial sealant without grinding first"
+    ],
+    "reviews": [
+      {
+        "author": "George K., Epoxy Floor Installer",
+        "rating": 5,
+        "verified": true,
+        "date": "2026-07-28",
+        "title": "Great profile on bare power-troweled slabs",
+        "comment": "Poured slabs are often too slick for epoxy. Clean & Etch opened the pores nicely and gave us the rough profile needed for 100% mechanical adhesion."
+      },
+      {
+        "author": "Sam P., Garage Builder",
+        "rating": 4,
+        "verified": true,
+        "date": "2026-09-02",
+        "title": "Good etch, make sure to dry slab completely",
+        "comment": "Followed instructions with a stiff bristle broom. Dried with box fans for 48 hours before rolling primer. No peeling after 6 months of vehicle traffic."
+      }
+    ],
+    "qa": [
+      {
+        "q": "Will this remove existing painted lines or sealer?",
+        "a": "No, chemical etch only works on bare concrete. Sealed or painted floors must be mechanically diamond ground."
+      }
+    ],
+    "image_url": "https://images.unsplash.com/photo-1607613009820-a29f7bb81c04?auto=format&fit=crop&w=600&q=80"
+  },
+  {
+    "id": "PROD-206",
+    "name": "Mapei Ultraplan 1 Plus Self-Leveling Underlayment (50 lb Bag)",
+    "brand": "Mapei",
+    "category": "Flooring Installation & Surface Prep",
+    "price": 36.9,
+    "rating": 4.9,
+    "review_count": 215,
+    "stock": 80,
+    "sku": "MAP-ULTRAPLAN1-50",
+    "description": "High-performance, fast-setting, polymer-modified self-leveling cement underlayment. Engineered to level uneven concrete and plywood subfloors from featheredge up to 1-1/2 inches thick before installing tile, LVP, or hardwood.",
+    "visual_profile": {
+      "dominant_colors": [
+        "white",
+        "blue",
+        "grey"
+      ],
+      "packaging_type": "cement_bag",
+      "keywords": [
+        "bag",
+        "sack",
+        "mapei",
+        "self leveling",
+        "underlayment",
+        "cement sack",
+        "paper bag"
+      ]
+    },
+    "key_specs": {
+      "Weight": "50 lbs (22.7 kg) multi-wall moisture-resistant bag",
+      "Thickness Range": "1/8\" to 1-1/2\" (up to 5\" with pea gravel aggregate)",
+      "Compressive Strength": "4,100 PSI at 28 days",
+      "Flow Time / Work Time": "15 minutes at 73°F",
+      "Walk on Time": "2 to 3 hours",
+      "Install Moisture-Insensitive Flooring": "12 to 16 hours (ceramic/stone tile)",
+      "Install Resilient/Hardwood Flooring": "24 to 48 hours"
+    },
+    "features": [
+      "Ultra-fluid consistency flows flat with minimal smoothing needed",
+      "Walk on in just 2-3 hours; minimizes jobsite downtime",
+      "Polymer modified for exceptional bond strength over concrete and plywood",
+      "Compatible with hydronic and electric in-floor radiant heating systems"
+    ],
+    "pros": [
+      "Flattens wavy, dished slabs to laser-perfect tolerances for luxury vinyl",
+      "Cures fast enough to walk on and set tile the very next morning",
+      "Virtually zero shrinkage cracking"
+    ],
+    "cons": [
+      "Short 15-minute working time—must have team ready with spike roller",
+      "Must prime substrate with Mapei Primer T or Primer L first"
+    ],
+    "reviews": [
+      {
+        "author": "Derrick S., Hardwood & LVP Contractor",
+        "rating": 5,
+        "verified": true,
+        "date": "2026-08-16",
+        "title": "The only self-leveler our crew touches",
+        "comment": "Leveling 1,200 sq ft for click-lock vinyl plank. Ultraplan flows out like water and merges seamlessly between bucket pours. The finished slab looked like mirror glass."
+      },
+      {
+        "author": "Julian M., Tile Setter",
+        "rating": 5,
+        "verified": true,
+        "date": "2026-10-11",
+        "title": "Encapsulated electric radiant heating wire flawlessly",
+        "comment": "Poured 3/8\" over Schluter Ditra-Heat electric heating cables. Dried rock-hard in 3 hours with zero cracks over the heating coils."
+      }
+    ],
+    "qa": [
+      {
+        "q": "Do I need to prime the subfloor before pouring?",
+        "a": "Yes! Always apply Mapei Primer T or Primer L to seal subfloor pores and guarantee maximum adhesion."
+      },
+      {
+        "q": "How much water is added per 50 lb bag?",
+        "a": "Add exactly 5.75 to 6.0 quarts of cool, clean water per bag. Do not over-water, as excess water weakens final PSI."
+      }
+    ],
+    "image_url": "https://images.unsplash.com/photo-1589939705384-5185137a7f0f?auto=format&fit=crop&w=600&q=80"
+  },
+  {
+    "id": "PROD-207",
+    "name": "Custom Building Products VersaBond Professional Tile Mortar (50 lb Thinset)",
+    "brand": "Custom Building Products",
+    "category": "Flooring Installation & Surface Prep",
+    "price": 19.85,
+    "rating": 4.7,
+    "review_count": 480,
+    "stock": 120,
+    "sku": "CBP-VERSABOND-50",
+    "description": "Professional polymer-modified thin-set mortar engineered for installing ceramic, porcelain, mosaic, and quarry tile over concrete, cement backerboard, and exterior grade plywood subfloors.",
+    "visual_profile": {
+      "dominant_colors": [
+        "white",
+        "green",
+        "black",
+        "grey"
+      ],
+      "packaging_type": "cement_bag",
+      "keywords": [
+        "bag",
+        "sack",
+        "thinset",
+        "mortar",
+        "versabond",
+        "tile glue",
+        "paper bag"
+      ]
+    },
+    "key_specs": {
+      "Weight": "50 lbs (22.7 kg)",
+      "Color": "Gray (also available in White for translucent tiles)",
+      "Standards": "Exceeds ANSI A118.4 and ANSI A118.11 specifications",
+      "Pot Life": "4 hours",
+      "Open Time": "20 to 25 minutes",
+      "Coverage": "Approx. 85-95 sq ft with 1/4\" x 1/4\" square notch trowel",
+      "Cure Time": "Grout after 24 hours"
+    },
+    "features": [
+      "Polymer modified—mixes with water only, no costly latex additives needed",
+      "Superior bond strength resists tile slippage and thermal shock",
+      "Approved for wet areas including curbless showers and exterior patios",
+      "Creamy, buttery consistency spreads smoothly with notched trowels"
+    ],
+    "pros": [
+      "Incredible value for an ANSI A118.4/A118.11 polymer modified thinset",
+      "Sticks heavy 12x24 porcelain floor tiles without sag or hollow spots",
+      "Generous pot life allows laying tile steadily all morning"
+    ],
+    "cons": [
+      "Not recommended for large heavy tiles over 15\" on walls (use Large Format Mortar for walls)",
+      "Dusty when mixing—wear a N95/P100 respirator"
+    ],
+    "reviews": [
+      {
+        "author": "Rafael D., Master Tile Craftsman",
+        "rating": 5,
+        "verified": true,
+        "date": "2026-07-25",
+        "title": "Everyday commercial workhorse mortar",
+        "comment": "Set thousands of feet of porcelain tile over Durock cement board and uncoupling membrane. VersaBond holds like iron once cured. Buttering consistency is perfect."
+      },
+      {
+        "author": "Corey T., Bathroom Renovation Pro",
+        "rating": 5,
+        "verified": true,
+        "date": "2026-09-08",
+        "title": "Never had a loose or hollow tile",
+        "comment": "Mix to a creamy peanut butter texture and comb ridges in straight lines. 100% mortar coverage on 12x24 tiles with back-buttering."
+      }
+    ],
+    "qa": [
+      {
+        "q": "Can VersaBond be used over plywood subfloors?",
+        "a": "Yes, it meets ANSI A118.11 for direct bond to exterior glue plywood subfloors in dry residential interior applications."
+      }
+    ],
+    "image_url": "https://images.unsplash.com/photo-1590402494682-cd3fb53b1f70?auto=format&fit=crop&w=600&q=80"
+  },
+  {
+    "id": "PROD-208",
+    "name": "Roberts 10-600 13\" Multi-Floor Vinyl Plank & Laminate Cutter",
+    "brand": "Roberts",
+    "category": "Flooring Installation & Surface Prep",
+    "price": 69.99,
+    "rating": 4.8,
+    "review_count": 350,
+    "stock": 35,
+    "sku": "ROB-10600",
+    "description": "Heavy-duty guillotine cutter designed for fast, 100% dust-free and silent cutting of vinyl plank (LVP/LVT), laminate, engineered wood, and siding up to 13 inches wide and 16mm thick. No cords or electricity needed.",
+    "visual_profile": {
+      "dominant_colors": [
+        "yellow",
+        "black",
+        "steel",
+        "silver"
+      ],
+      "packaging_type": "hand_tool_cutter",
+      "keywords": [
+        "laminate cutter",
+        "vinyl cutter",
+        "guillotine",
+        "blade",
+        "lever",
+        "roberts",
+        "table",
+        "cutter"
+      ]
+    },
+    "key_specs": {
+      "Max Cut Width": "13 inches (330 mm)",
+      "Max Material Thickness": "16 mm (5/8 inch)",
+      "Angle Cuts": "0° to 45° adjustable guide",
+      "Blade Type": "Replaceable 4mm thick resharpenable tungsten steel blade",
+      "Weight": "14.3 lbs",
+      "Noise Level": "0 dB (completely silent)"
+    },
+    "features": [
+      "Zero airborne sawdust or silica dust—safely cut inside finished rooms",
+      "Silent lever mechanism allows late-night installation in occupied apartments",
+      "Long ergonomic handle provides huge leverage for effortless chops",
+      "Miter guide locks at 45 degrees for custom herringbone and diagonal floors"
+    ],
+    "pros": [
+      "Cuts flooring right where you are kneeling without walking outside to a chop saw",
+      "Saves hours of cleanup since there is zero sawdust",
+      "Cuts dense SPC rigid core vinyl planks cleanly without splintering wear layer"
+    ],
+    "cons": [
+      "Cannot rip boards lengthwise (cross-cuts and angle cuts only; use jigsaw for rips)",
+      "Blade must be kept sharp when cutting tough high-wear laminate"
+    ],
+    "reviews": [
+      {
+        "author": "Kyle J., Flooring Installer",
+        "rating": 5,
+        "verified": true,
+        "date": "2026-08-30",
+        "title": "Doubled my daily square footage output",
+        "comment": "No more running up and down 3 flights of stairs to the chopsaw in the garage. Keep this right next to you on the subfloor. One push of the handle gives a clean factory cut."
+      },
+      {
+        "author": "Anthony R., Apartment Maintenance Supervisor",
+        "rating": 5,
+        "verified": true,
+        "date": "2026-10-06",
+        "title": "Silent cuts in occupied condo buildings",
+        "comment": "Replaced carpet with LVP in high-rise condos without waking neighbors or setting off smoke/dust alarms. Paid for itself on unit #1."
+      }
+    ],
+    "qa": [
+      {
+        "q": "Can this cutter cut SPC stone plastic composite vinyl?",
+        "a": "Yes! The 4mm tungsten blade handles dense SPC rigid core, WPC, standard vinyl, and laminate up to 16mm thickness."
+      }
+    ],
+    "image_url": "https://images.unsplash.com/photo-1505798577917-a65157d3320a?auto=format&fit=crop&w=600&q=80"
+  },
+  {
+    "id": "PROD-209",
+    "name": "Bostik Best Urethane Wood & Parquet Flooring Adhesive (4 Gallon Pail)",
+    "brand": "Bostik",
+    "category": "Flooring Installation & Surface Prep",
+    "price": 145.0,
+    "rating": 4.8,
+    "review_count": 110,
+    "stock": 28,
+    "sku": "BST-BEST-4G",
+    "description": "High-performance one-part moisture-cure urethane wood flooring adhesive. Engineered to bond solid, engineered hardwood, bamboo, and parquet flooring to concrete and plywood, with built-in crack bridging and sound abatement.",
+    "visual_profile": {
+      "dominant_colors": [
+        "blue",
+        "white",
+        "black"
+      ],
+      "packaging_type": "heavy_pail",
+      "keywords": [
+        "bucket",
+        "pail",
+        "bostik",
+        "adhesive",
+        "glue",
+        "blue pail",
+        "plastic bucket"
+      ]
+    },
+    "key_specs": {
+      "Volume": "4 Gallons (15.1 L)",
+      "Chemistry": "Elastomeric Moisture-Curing Polyurethane",
+      "Open Time": "60 to 90 minutes",
+      "Coverage": "Up to 180 sq ft per pail (depending on trowel notch)",
+      "VOC Content": "Low VOC, LEED qualified",
+      "Moisture Vapor Protection": "Up to 12 lbs MVER / 85% RH"
+    },
+    "features": [
+      "Permanent elastomeric bond expands and contracts with seasonal wood movement",
+      "Superior green grab holds long wide-plank hardwood boards down flat",
+      "Anti-fracture membrane bridges subfloor shrinkage cracks up to 1/8 inch",
+      "Easy clean formula when using Bostik Ultimate Adhesive Remover"
+    ],
+    "pros": [
+      "The undisputed gold standard adhesive for wide-plank engineered and solid oak",
+      "Flexible rubber-like bond prevents hollow sound and board popping",
+      "Excellent moisture vapor suppression from concrete slabs"
+    ],
+    "cons": [
+      "Must clean off wood surface immediately before cure or it is very tough to remove",
+      "Heavy 55 lb pail requires strong arm to tote"
+    ],
+    "reviews": [
+      {
+        "author": "Nils G., Custom Hardwood Specialist",
+        "rating": 5,
+        "verified": true,
+        "date": "2026-09-01",
+        "title": "Installed 3,000 sq ft of 7-inch French oak over slab",
+        "comment": "Wide plank solid oak on a concrete slab will cup and lift if you use cheap glue. Bostik Best grips like a vise and stays flexible for decades. Never had a single callback."
+      },
+      {
+        "author": "Aaron B., Luxury Builder",
+        "rating": 5,
+        "verified": true,
+        "date": "2026-10-14",
+        "title": "High initial grab holds bowed boards down",
+        "comment": "The wet suction grab is phenomenal. Even slightly bowed boards stay glued down tight without weighting them with concrete blocks."
+      }
+    ],
+    "qa": [
+      {
+        "q": "What happens if glue gets on the finished face of the hardwood?",
+        "a": "Wipe it off immediately using Bostik Ultimate Adhesive Remover towels while wet. Do not let urethane adhesive fully cure on prefinished wood surfaces."
+      }
+    ],
+    "image_url": "https://images.unsplash.com/photo-1584622650111-993a426fbf0a?auto=format&fit=crop&w=600&q=80"
+  },
+  {
+    "id": "PROD-210",
+    "name": "Marshalltown 1/2\" x 1/2\" Square Notch Pro Stainless Flooring Trowel",
+    "brand": "Marshalltown",
+    "category": "Flooring Installation & Surface Prep",
+    "price": 27.5,
+    "rating": 4.9,
+    "review_count": 195,
+    "stock": 65,
+    "sku": "MSH-19154-12X12",
+    "description": "Contractor-grade heavy duty stainless steel square notch trowel engineered for large format tile mortars and thick-bed flooring adhesives. Features DuraSoft handle and hardened aluminum mounting shank.",
+    "visual_profile": {
+      "dominant_colors": [
+        "silver",
+        "yellow",
+        "black",
+        "steel"
+      ],
+      "packaging_type": "hand_tool_trowel",
+      "keywords": [
+        "trowel",
+        "notched trowel",
+        "marshalltown",
+        "blade",
+        "stainless steel",
+        "handle",
+        "hand tool"
+      ]
+    },
+    "key_specs": {
+      "Notch Size": "1/2 inch x 1/2 inch x 1/2 inch Square Notch",
+      "Blade Material": "Hardened and tempered stainless steel (rust proof)",
+      "Blade Dimensions": "11 inch x 4-1/2 inch",
+      "Handle Type": "Resilient DuraSoft grip with finger guard",
+      "Mounting": "Cast aluminum alloy shank riveted to blade",
+      "Country of Origin": "USA"
+    },
+    "features": [
+      "Stainless steel blade will never rust even when left wet overnight",
+      "Provides ideal 1/2\" mortar ridge height for large format 12x24 and 24x48 floor tiles",
+      "DuraSoft ergonomic handle reduces hand fatigue during 1,000+ sq ft spread days",
+      "Beveled notch edges comb mortar smoothly without dragging"
+    ],
+    "pros": [
+      "Will not rust, pitting or dulling like cheaper carbon steel trowels",
+      "DuraSoft grip is the most comfortable handle on the market",
+      "Delivers consistent 90%+ mortar coverage on large format floor tile"
+    ],
+    "cons": [
+      "1/2 x 1/2 notch spreads a lot of mortar—not for small mosaic or subway wall tile",
+      "Slightly heavier than standard carbon steel"
+    ],
+    "reviews": [
+      {
+        "author": "Marco F., Commercial Tile Setter",
+        "rating": 5,
+        "verified": true,
+        "date": "2026-08-11",
+        "title": "Stainless is worth every extra dollar",
+        "comment": "Carbon steel trowels rust in the bucket overnight and leave brown streaks in your mortar. This Marshalltown cleans off with a hose and stays shiny and sharp forever."
+      },
+      {
+        "author": "Dave W., Flooring Pro",
+        "rating": 5,
+        "verified": true,
+        "date": "2026-09-27",
+        "title": "Essential for 12x24 porcelain floor tiles",
+        "comment": "You cannot get proper collapse and coverage on big floor tiles with a 1/4 inch trowel. This 1/2 inch notch lays down uniform ridges that collapse completely when walked on."
+      }
+    ],
+    "qa": [
+      {
+        "q": "What size tile is this 1/2 x 1/2 notch trowel designed for?",
+        "a": "It is engineered for large format tiles with any edge 15 inches or greater (such as 12x24, 24x24, or 24x48 inch tiles) to guarantee proper mortar bed collapse."
+      }
+    ],
+    "image_url": "https://images.unsplash.com/photo-1590856029826-c7a73142bbf1?auto=format&fit=crop&w=600&q=80"
+  }
+]

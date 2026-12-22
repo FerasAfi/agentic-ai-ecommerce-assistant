@@ -1,0 +1,27 @@
+services:
+  app:
+    build: .
+    ports:
+      - "8501:8501"
+    environment:
+      APP_DATA_DIR: /data
+      OLLAMA_BASE_URL: ${OLLAMA_BASE_URL:-http://ollama:11434}
+      OLLAMA_MODEL: ${OLLAMA_MODEL:-llama3.2}
+      VISION_MODEL: ${VISION_MODEL:-gemma3:4b}
+    volumes:
+      - app-data:/data
+    restart: unless-stopped
+
+  ollama:
+    image: ollama/ollama:latest
+    profiles:
+      - llm
+    ports:
+      - "${OLLAMA_PORT:-11434}:11434"
+    volumes:
+      - ollama-models:/root/.ollama
+    restart: unless-stopped
+
+volumes:
+  app-data:
+  ollama-models:
